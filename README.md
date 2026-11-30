@@ -8,6 +8,9 @@ An SRE agent that decides when <i>not</i> to act · 1st Place, ITIDA DevOps Day 
 <br/><br/>
 <a href="https://github.com/S2800-0/icvsp-prototype"><img src="assets/pill_icvsp.svg" height="38" alt="ICVSP" /></a><br/>
 Road-hazard warnings on the edge with a trust engine
+<br/><br/>
+<a href="https://github.com/S2800-0/microverse"><img src="assets/pill_microverse.svg" height="38" alt="Microverse" /></a><br/>
+Turn a photo of a real place into a living little world, then change one thing and see what happens
 </p>
 <p align="center"><a href="https://github.com/S2800-0?tab=repositories"><img src="assets/icons/projects.png" width="24" alt="Projects" align="center" /> Explore my repositories ↗</a></p>
 
